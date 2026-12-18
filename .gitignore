@@ -1,0 +1,12 @@
+# Archivos locales, temporales y sensibles
+.env
+.env.*
+*.pem
+*.key
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+privado/
+confidencial/
+expedientes-reales/
